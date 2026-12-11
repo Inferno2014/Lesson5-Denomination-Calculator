@@ -1,0 +1,16 @@
+from tkinter import *
+root = Tk()
+root.title('Top Window')
+root.geometry('500x400')
+def topwin():
+    top = Toplevel()
+    top.title('This is the Top Window')
+    top.geometry('200x100')
+    l2 = Label(top,text='This is a top window!')
+    l2.pack()
+    top.mainloop()
+l = Label(root,text='This is the root window!')
+l.pack()
+btn = Button(root,text='Click here to open another window!',command=topwin,bg='green')
+btn.pack()
+root.mainloop()
